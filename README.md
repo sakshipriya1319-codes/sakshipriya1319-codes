@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=SAKSHI%20PRIYA&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Python%20%26%20Network%20Security%20Developer&descAlignY=60&descSize=20" alt="banner">
+  <img src="./banner.svg" alt="banner">
 </h1>
 
 <h3 align="center">
@@ -61,5 +61,9 @@
 <h3 align="center">🐍 Contribution Snake</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sakshipriya1319-codes/sakshipriya1319-codes/output/github-contribution-grid-snake.svg" alt="snake">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakshipriya1319-codes/sakshipriya1319-codes/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakshipriya1319-codes/sakshipriya1319-codes/output/github-contribution-grid-snake.svg">
+    <img alt="snake" src="https://raw.githubusercontent.com/sakshipriya1319-codes/sakshipriya1319-codes/output/github-contribution-grid-snake.svg">
+  </picture>
 </p>
